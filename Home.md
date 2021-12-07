@@ -4,3 +4,4 @@ ________________________________________________________________________________
 
 Summary: For this Github project, our group has assembled various functions learned from this semester (Paramiko, netconf, etc) and apply these functions to a chat bot that will report back our desired information.
 The Topology is the following:
+![](https://cdn.discordapp.com/attachments/914963970996195348/917492749643706408/2.PNG)
