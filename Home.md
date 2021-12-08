@@ -2,18 +2,27 @@
 ## This is for Group 6 of CNIT 381-002
 ___________________________________________________________________________________________________________________________________________________________
 
-### Summary: For this Github project, our group has assembled various functions learned from this semester (Paramiko, netconf, etc) and apply these functions to a chat bot that will report back our desired information.
+### Summary: For this Github project, our group has assembled various functions learned from this semester (Paramiko, netconf, etc) and apply these functions to a ChatBot that will report back our desired information.
 ___________________________________________________________________________________________________________________________________________________________
 ### The Topology is the following:
 ![](https://cdn.discordapp.com/attachments/914963970996195348/917492749643706408/2.PNG)
 Our project consists of 3 Virtual machines (1 lab Virtual Machine and 2 CSR1Kv router Virtual Machines)
 
 ## Functions: This project uses a set of functions obtained over the course of this fall 2021 semester that includes the following;
-1. Paramiko: 
-2. Netconf:
-3. Ansible:
-4. Genie Bot:
-5. Genie Monitor Skill:
+#1. Paramiko:
+Paramiko is a Python library that allows you to utilize SSH and perform the execution of pre-programmed configurations. This is a great tool that when working in tandem with the Python programming language will allow you to make broad and efficient changes throughout your network and is capable of being done within seconds.
+
+If you were to take a look at the GroupLabParamiko.py file, you'll see that we have it set up so that it will connect to our two routers in the topology and will retrieve information on CDP or if it's even configured. This is connected to the ChatBot and has it so that you will see the information retrieved by the script.
+![](https://media.discordapp.net/attachments/773368023108550656/917934802437558324/unknown.png?width=900&height=546)
+
+#2. Netconf:
+Netconf is a more standardized type of scripting, utilizing the YAML file structure to make alterations and configurations and rather than simply just being done through SSH like Paramiko it can be used from wherever by transporting its traffic utilizing SSH, TLS, and HTTPS amongst others allowing it to be a powerful tool that can be utilized securely.
+
+In our case in the script NetConf-OSPF.py and Netconf-encryption.py we utilize it to setup OSPF and set the password encryption for passwords to AES.
+ 
+#3. Ansible:
+#4. Genie Bot:
+#5. Genie Monitor Skill:
 ___________________________________________________________________________________________________________________________________________________________
 ### How to assemble this Project
 Note: It is recommended to use Oracle Virtual Box for the virtual machines. Insure Webex desktop is installed on the lab VM.
