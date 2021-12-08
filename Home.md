@@ -27,8 +27,8 @@ This takes away a lot of the pre-setup of Netconf and Paramiko away and gives us
 ![](https://media.discordapp.net/attachments/773368023108550656/917933718369357874/unknown.png)
 
 #4. Genie Bot:
+The Genie Bot is a python library that allows for the easy comparison and extraction of network configurations and network configuration information and also for easy formatting of said information. We utilized the Monitor_Interfaces.py script to check which interfaces any such router knowns and gives us the name, whether the IP address was configured, and the subnet address.
+![](https://media.discordapp.net/attachments/773368023108550656/917933821519884328/unknown.png?width=493&height=546)
 
 #5. Genie Monitor Skill:
-___________________________________________________________________________________________________________________________________________________________
-### How to assemble this Project
-Note: It is recommended to use Oracle Virtual Box for the virtual machines. Insure Webex desktop is installed on the lab VM.
+
