@@ -16,12 +16,18 @@ If you were to take a look at the GroupLabParamiko.py file, you'll see that we h
 ![](https://media.discordapp.net/attachments/773368023108550656/917934802437558324/unknown.png?width=900&height=546)
 
 #2. Netconf:
-Netconf is a more standardized type of scripting, utilizing the YAML file structure to make alterations and configurations and rather than simply just being done through SSH like Paramiko it can be used from wherever by transporting its traffic utilizing SSH, TLS, and HTTPS amongst others allowing it to be a powerful tool that can be utilized securely.
+Netconf is a more standardized type of scripting, utilizing the YAML file structure to make alterations and configurations and rather than simply just being done through SSH like Paramiko it can be used from wherever by transporting its traffic-utilizing SSH, TLS, and HTTPS amongst others allowing it to be a powerful tool that can be utilized securely.
 
-In our case in the script NetConf-OSPF.py and Netconf-encryption.py we utilize it to setup OSPF and set the password encryption for passwords to AES.
+In our case in the script NetConf-OSPF.py and Netconf-encryption.py which we utilized to set up OSPF and set the password encryption to AES.
  
 #3. Ansible:
+Ansible is another type of standardized scripting software however it doesn't utilize python like Netconf or Paramiko. All Ansible Scripts are run through the Ansible Engine, which based on the host/inventory file it will connect through SSH to hosts and execute the tasks described in its playbook, these tasks are created in a generic .YAML file.
+
+This takes away a lot of the pre-setup of Netconf and Paramiko away and gives us an incredibly powerful tool. We utilized the ansible.cfg, Loobacks.yaml, Loobacks1.yaml, and the Inventory files to create 10 unique Loopback addresses.
+![](https://media.discordapp.net/attachments/773368023108550656/917933718369357874/unknown.png)
+
 #4. Genie Bot:
+
 #5. Genie Monitor Skill:
 ___________________________________________________________________________________________________________________________________________________________
 ### How to assemble this Project
